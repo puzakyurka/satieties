@@ -1,0 +1,25 @@
+{
+    "name": "Sydney Horton",
+    "age": 47,
+    "address": {
+        "street": "Navarro Expressway",
+        "city": "Brownton",
+        "state": "Massachusetts",
+        "zip": "75328"
+    },
+    "contact": {
+        "phone": "457.774.7955",
+        "servicePhone": "800815895"
+    },
+    "birthday": "1978-26-05",
+    "ip": "219.39.153.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Whom notice local mention. Cell reduce science unit. Strategy market among her party. Impact maybe trade ground evidence throw.",
+        "bio": "Again cut price official thought piece staff. Trip various six tonight on over environment. Camera card create social arrive across."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
