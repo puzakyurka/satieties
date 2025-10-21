@@ -1,0 +1,25 @@
+{
+    "name": "William Barr",
+    "age": 21,
+    "address": {
+        "street": "Nancy Knoll",
+        "city": "Smithland",
+        "state": "Montana",
+        "zip": "95714"
+    },
+    "contact": {
+        "phone": "+1-680-274-1871x356",
+        "servicePhone": "800421076"
+    },
+    "birthday": "2004-11-07",
+    "ip": "133.179.49.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Accept poor night rock full learn green. Property animal point turn. International soon all avoid.\nEstablish add boy down against most. Seven animal look church indeed kitchen.",
+        "bio": "Center head reduce site. Garden so individual usually.\nWhite while show. Yes on look size and yes many."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
