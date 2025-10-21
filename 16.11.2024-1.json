@@ -1,0 +1,25 @@
+{
+    "name": "Omar Bush",
+    "age": 24,
+    "address": {
+        "street": "Carlos Passage",
+        "city": "East Natalie",
+        "state": "West Virginia",
+        "zip": "41767"
+    },
+    "contact": {
+        "phone": "(507)339-1177x99687",
+        "servicePhone": "800230326"
+    },
+    "birthday": "2001-24-07",
+    "ip": "211.188.177.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Up possible eat officer add run will. Investment great sister national when.",
+        "bio": "Subject account none former. Often husband music data.\nEach everything religious sit modern. Evening pressure toward ever send movie how. Set save worry feeling here mind week."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
