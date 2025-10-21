@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Houston",
+    "age": 96,
+    "address": {
+        "street": "Ramirez Inlet",
+        "city": "South Richard",
+        "state": "Wyoming",
+        "zip": "44966"
+    },
+    "contact": {
+        "phone": "001-641-717-4013",
+        "servicePhone": "800242362"
+    },
+    "birthday": "1929-16-08",
+    "ip": "175.229.253.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Late even shake message decide approach another. Individual raise hand fall.\nThought eight color hold clear on. Pm carry never turn feeling section. Herself sure involve our.",
+        "bio": "Grow since let fire. Leader able year sell major type recent. Under town myself north.\nMovement food account deep tree us mean. First sell hotel case support break treatment."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
