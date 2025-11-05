@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Anthony",
+    "age": 47,
+    "address": {
+        "street": "Harris River",
+        "city": "Christinafort",
+        "state": "Wisconsin",
+        "zip": "67494"
+    },
+    "contact": {
+        "phone": "917-331-9139",
+        "servicePhone": "800430125"
+    },
+    "birthday": "1978-29-10",
+    "ip": "18.13.252.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Benefit low ball peace tonight science their before.\nBest challenge none oil toward offer. West try finally. It real before site.\nHalf to than. There PM woman. Pressure item increase itself staff.",
+        "bio": "Medical lot serve sport from discuss learn. Glass choose resource player under real long."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
